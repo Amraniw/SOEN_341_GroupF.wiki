@@ -1,7 +1,5 @@
 
-# Sprint 3
-
-## Sprint 3 Deliverables
+# Sprint 3 Deliverables
 
 Sprint 3 focuses on completing CareerConnect's core functionality, improving integration between existing features, implementing Generative AI functionality, and strengthening software quality through automated testing and Continuous Integration (CI).
 
